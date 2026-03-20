@@ -22,5 +22,3 @@ Multi-modal deep learning architecture combining:
 2. **Image Encoder:** EfficientNet-B0 (5M parameters)
 3. **TF-IDF Features:** 500-dimensional sparse features
 4. **Numeric Features:** 16 engineered features
-
-### Architecture Details
